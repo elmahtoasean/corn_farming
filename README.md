@@ -285,7 +285,7 @@ corn_farming/
 
 ---
 
-## 🚀 Installation and Setup
+## Installation and Setup
 
 Follow these steps to run the project locally.
 
